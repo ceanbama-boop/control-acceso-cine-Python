@@ -1,0 +1,43 @@
+--------------------------------------
+Problema:
+En un cine, los niños menores de 12 años pagan $10, los adolescentes entre 12 y 17 pagan $15, y los adultos desde 18 años pagan $20.
+Queremos un programa que:
+
+1. Pida la edad del usuario.
+
+2. Según su edad, determine cuánto debe pagar.
+
+3. Muestre el precio de la entrada.
+-------------------------------------
+
+-------------------------------------
+
+Algoritmo:
+
+1. Pedir la edad del usuario
+2. si edad es menor 10 igual $10
+3. si edad entre 12 y 17 = $15
+4. si edad es mayor o igual 18 = $20
+5. Mostrar precios
+-------------------------------------
+
+
+--------------------------------------
+Pseudocodigo
+Inicio
+Pasos:
+
+1. Pedir la edad del usuario
+
+2. si edad < 12
+    precio = $10
+
+3. sino si edad < 18
+    precio = $15
+    
+4. sino
+    precio = $20
+
+5. Mostrar precio
+
+Fin
